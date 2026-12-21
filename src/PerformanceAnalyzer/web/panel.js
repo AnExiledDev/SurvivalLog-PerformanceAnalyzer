@@ -1,6 +1,7 @@
 // The Performance Analyzer panel, drawn over the game's web UI in its own shadow root. It only shows what the plugin
 // sends twice a second and sends back what the buttons ask for; the measuring happens in the plugin and in the web
 // probe. The small overlay in the top-right corner lives in the same root and draws even with the panel closed.
+// text-rules: a tool for mod makers, shown in English only, so its lines are not translated.
 (function () {
   if (window.__slperfanalyzer) return;
 
