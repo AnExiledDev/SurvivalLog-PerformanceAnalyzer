@@ -44,7 +44,7 @@
     <AssemblyMetadata Include="ModManager.Description" Value="A testing tool that finds out what makes the game slow. It times other mods' hooks and update methods, the game code inside hooked methods and the scripts each mod runs in the menus. It also keeps every frame that stutters, with what ran in it. Press Insert (the default key) to open the panel. Copy report puts a text report on the clipboard.&#10;一个查找游戏卡顿来源的测试工具。它统计其他模组的钩子与更新方法、被钩住的游戏代码，以及各模组在菜单中运行的脚本所用的时间，还会记下每一个卡顿帧以及其中运行的内容。按 Insert（默认按键）打开面板。「Copy report」会把一份文字报告复制到剪贴板。" />
     <AssemblyMetadata Include="ModManager.Author" Value="AnExiledDev" />
     <AssemblyMetadata Include="ModManager.Category" Value="Tools" />
-    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.1.20719" />
+    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.3.25706" />
     <AssemblyMetadata Include="ModManager.Settings" Value="Live" />
     <AssemblyMetadata Include="ModManager.GitHub" Value="AnExiledDev/SurvivalLog-PerformanceAnalyzer" />
     <AssemblyMetadata Include="ModManager.Changelog" Value="https://github.com/AnExiledDev/SurvivalLog-PerformanceAnalyzer/blob/main/CHANGELOG.md" />

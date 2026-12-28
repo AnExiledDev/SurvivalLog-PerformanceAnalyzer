@@ -4,6 +4,7 @@
 
 - New look for the panel, the corner overlay and the notices.
 - Point at a button, a number or a method to read what it is, next to the tabs. Before, these hints never showed in the game.
+- Made for Survival Log 1.3.25706.
 
 ## 0.7.11
 
