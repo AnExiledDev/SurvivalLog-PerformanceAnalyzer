@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+
+- New look for the panel, the corner overlay and the notices.
+- Point at a button, a number or a method to read what it is, next to the tabs. Before, these hints never showed in the game.
+
 ## 0.7.11
 
 - Clearer wording in the settings and the report.

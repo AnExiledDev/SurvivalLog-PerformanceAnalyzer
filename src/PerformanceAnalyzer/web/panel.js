@@ -25,7 +25,7 @@
   root.innerHTML = '<style>' + (window.__slperfanalyzerCss || '') + '</style>' +
     '<div id="overlay" hidden></div>' +
     '<div id="panel" hidden>' +
-    '<header><div class="brand"><b>PERFORMANCE ANALYZER</b><span id="ver"></span></div>' +
+    '<header><div class="brand"><b>Performance Analyzer</b><span id="ver"></span></div>' +
     '<div id="rec"></div>' +
     '<div class="actions">' +
     '<button data-act="toggle" id="toggle">Start</button>' +
@@ -34,10 +34,10 @@
     '<button data-act="copy" title="Put the plain-text report on the clipboard">Copy report</button>' +
     '<button data-act="save" title="Save the report, the frames file and the seconds file to BepInEx/performance-analyzer">Save report</button>' +
     '<button data-act="trace" title="Record the menus for 10 seconds and save the trace to BepInEx/performance-analyzer. The trace key (End by default) does the same with the panel closed">Trace 10 s</button>' +
-    '<button data-act="overlay" id="ovl"title="Show frame time in the top-right corner with the panel closed">Overlay</button>' +
-    '<button data-act="close" class="x" title="Close (Esc)">X</button>' +
+    '<button data-act="overlay" id="ovl" title="Show frame time in the top-right corner with the panel closed">Overlay</button>' +
+    '<button data-act="close" class="x" title="Close (Esc)">\u2715</button>' +
     '</div></header>' +
-    '<nav id="tabs"></nav>' +
+    '<div class="under"><nav id="tabs"></nav><span id="hint"></span></div>' +
     '<main id="main"></main>' +
     '<footer id="foot"></footer>' +
     '</div>' +
@@ -68,6 +68,14 @@
     else if (act === 'close') send('close');
     else if (act === 'refresh') send('tab|report');
     else send(act);
+  });
+
+  // The game's web view never shows a title by itself, so the hint of whatever the pointer is on goes beside the tabs.
+  root.addEventListener('mouseover', (e) => {
+    const el = e.target.closest ? e.target.closest('[title]:not([title=""])') : null;
+    const text = el ? el.getAttribute('title') : '';
+
+    if ($('#hint').textContent !== text) $('#hint').textContent = text;
   });
 
   root.addEventListener('input', (e) => {
